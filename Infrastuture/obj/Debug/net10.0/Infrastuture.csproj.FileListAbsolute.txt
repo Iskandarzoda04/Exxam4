@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\exam\Infrastuture\bin\Debug\net10.0\Infrastuture.deps.json
+C:\Users\user\Desktop\exam\Infrastuture\bin\Debug\net10.0\Infrastuture.dll
+C:\Users\user\Desktop\exam\Infrastuture\bin\Debug\net10.0\Infrastuture.pdb
+C:\Users\user\Desktop\exam\Infrastuture\bin\Debug\net10.0\Domain.dll
+C:\Users\user\Desktop\exam\Infrastuture\bin\Debug\net10.0\Domain.pdb
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\Infrastuture.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\Infrastuture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\Infrastuture.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\Infrastuture.AssemblyInfo.cs
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\Infrastuture.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\Infrastu.829F6812.Up2Date
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\Infrastuture.dll
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\refint\Infrastuture.dll
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\Infrastuture.pdb
+C:\Users\user\Desktop\exam\Infrastuture\obj\Debug\net10.0\ref\Infrastuture.dll
